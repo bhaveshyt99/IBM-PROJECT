@@ -1,0 +1,16 @@
+# Core Application Dependencies (Tested on Python 3.12)
+streamlit==1.68.0
+opencv-python==5.1.0.95
+mediapipe==1.4.0
+deepface==0.0.106
+tensorflow>=2.16.1,<2.20.0
+tf-keras==2.19.0
+pandas==3.1.2
+numpy==2.1.3
+matplotlib==3.11.2
+pillow==13.0.0
+
+# Testing & Documentation Generation
+pytest==9.2.0
+reportlab==5.1.3
+python-pptx==1.0.2
